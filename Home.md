@@ -1,4 +1,4 @@
-Example for an offline json file:
+An example for a minimalistic offline json file:
 
 
 ```json
@@ -11,7 +11,6 @@ Example for an offline json file:
                         "Name": "my_account",
                         "SubAccounts": [
                             {
-                                "Category": "",
                                 "Name": "subaccount1"
                             },
                             {
